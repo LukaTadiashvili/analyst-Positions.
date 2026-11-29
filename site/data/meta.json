@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:04+04:00",
+ "updated": "2026-11-29T17:23+04:00",
  "active": 90,
  "total": 173,
  "new": 0,
@@ -9,31 +9,31 @@
    "site": "jobs.ge",
    "ok": true,
    "count": 63,
-   "sec": 14.0
+   "sec": 13.8
   },
   {
    "site": "hr.ge",
    "ok": true,
    "count": 31,
-   "sec": 23.2
+   "sec": 24.9
   },
   {
    "site": "myjobs.ge",
    "ok": true,
    "count": 8,
-   "sec": 59.9
+   "sec": 60.1
   },
   {
    "site": "cv.ge",
    "ok": true,
    "count": 24,
-   "sec": 26.7
+   "sec": 25.1
   },
   {
    "site": "hh.ge",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "sec": 3.2
+   "error": "https://www.hh.ge/ka/vacancies/: HTTP Error 503: Service Unavailable"
   },
   {
    "site": "TBC კარიერა",
@@ -45,19 +45,19 @@
    "site": "openjobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 14.6
+   "sec": 13.5
   },
   {
    "site": "unijobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 15.7
+   "sec": 14.3
   },
   {
    "site": "joob.ge",
    "ok": true,
    "count": 0,
-   "sec": 40.8
+   "sec": 36.4
   }
  ]
 }
