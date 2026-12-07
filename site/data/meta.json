@@ -1,63 +1,71 @@
 {
- "updated": "2026-12-07T01:22+04:00",
- "active": 89,
- "total": 195,
- "new": 0,
- "newIds": [],
+ "updated": "2026-12-07T19:20+04:00",
+ "active": 97,
+ "total": 202,
+ "new": 7,
+ "newIds": [
+  "284080385219",
+  "4e5af74fe9d5",
+  "756aa3c0e67b",
+  "e070f107f8fd",
+  "eec2744b4041",
+  "73b472391a78",
+  "814bf4dd88cc"
+ ],
  "sources": [
   {
    "site": "jobs.ge",
    "ok": true,
-   "count": 62,
-   "sec": 10.6
+   "count": 68,
+   "sec": 14.5
   },
   {
    "site": "hr.ge",
    "ok": true,
-   "count": 26,
-   "sec": 20.0
+   "count": 30,
+   "sec": 33.7
   },
   {
    "site": "myjobs.ge",
    "ok": true,
    "count": 10,
-   "sec": 62.5
+   "sec": 67.8
   },
   {
    "site": "cv.ge",
    "ok": true,
-   "count": 18,
-   "sec": 19.6
+   "count": 22,
+   "sec": 31.3
   },
   {
    "site": "hh.ge",
    "ok": true,
    "count": 0,
-   "sec": 2.4
+   "sec": 2.9
   },
   {
    "site": "TBC კარიერა",
    "ok": true,
-   "count": 7,
-   "sec": 1.4
+   "count": 9,
+   "sec": 3.0
   },
   {
    "site": "openjobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 12.5
+   "sec": 12.2
   },
   {
    "site": "unijobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 12.9
+   "sec": 12.5
   },
   {
    "site": "joob.ge",
    "ok": true,
    "count": 0,
-   "sec": 31.3
+   "sec": 24.7
   }
  ]
 }
