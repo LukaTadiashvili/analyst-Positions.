@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:44+04:00",
+ "updated": "2026-12-10T08:18+04:00",
  "active": 90,
  "total": 207,
  "new": 0,
@@ -9,25 +9,25 @@
    "site": "jobs.ge",
    "ok": true,
    "count": 65,
-   "sec": 11.4
+   "sec": 10.8
   },
   {
    "site": "hr.ge",
    "ok": true,
    "count": 28,
-   "sec": 25.1
+   "sec": 25.9
   },
   {
    "site": "myjobs.ge",
    "ok": true,
    "count": 9,
-   "sec": 66.5
+   "sec": 66.2
   },
   {
    "site": "cv.ge",
    "ok": true,
    "count": 21,
-   "sec": 25.8
+   "sec": 24.1
   },
   {
    "site": "hh.ge",
@@ -45,19 +45,19 @@
    "site": "openjobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 13.5
+   "sec": 12.8
   },
   {
    "site": "unijobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 13.6
+   "sec": 12.9
   },
   {
    "site": "joob.ge",
    "ok": true,
    "count": 0,
-   "sec": 34.7
+   "sec": 25.1
   }
  ]
 }
