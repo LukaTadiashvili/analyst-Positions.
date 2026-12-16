@@ -1,6 +1,477 @@
 {
-"updated": "2026-12-15T14:53+04:00",
+"updated": "2026-12-16T04:22+04:00",
 "jobs": [
+{
+"id": "ca6752387346",
+"title": "Oracle მონაცემთა ბაზის დეველოპერი/რეპორტინგის სპეციალისტი",
+"company": "მაგთიკომი",
+"logo": "https://jobs.ge/data/clients/logo_icon/3182_magti_9951230.gif",
+"salary": null,
+"published": "2026-12-16",
+"deadline": "2027-01-16",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774784"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=774784",
+"firstSeen": "2026-11-26T17:54+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"SQL",
+"ETL",
+"DWH",
+"Oracle"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 3,
+"level": "Middle",
+"direction": "მონაცემები / BI",
+"remote": null,
+"summary": {
+"about": "შპს \"მაგთიკომი\" აცხადებს ვაკანსიას Oracle-ის მონაცემთა ბაზის დეველოპერის/რეპორტინგის სპეციალისტის პოზიციაზე. დასაქმებულს მოუწევს დიდი მოცულობის მონაცემებთან გაცნობა, მუშაობა, მათი მხარდაჭერა და განვითარება.",
+"duties": [
+"პერიოდული და Ad Hoc რეპორტების მომზადება/ანალიზი",
+"ETL პროცესების შექმნა/ცვლილება/მონიტორინგი",
+"Data Warehouse პროექტში მონაწილეობა",
+"სხვადასხვა ვიზუალიზაციის ხელსაწყოების გამოყენებით რეპორტების აწყობა, ავტომატიზაცია, ოპტიმიზაცია",
+"მონაცემების შესწავლა (საჭიროების შემთხვევაში შესაბამის პირებთან კომუნიკაცია)"
+],
+"reqs": [
+"უმაღლესი განათლება ინფორმაციული ტექნოლოგიების ან ტექნიკური სპეციალობების მიმართულებით",
+"მონაცემთა რელაციურ ბაზებთან (Oracle, MS SQL და ა.შ.) მუშაობის მინიმუმ 3 წლიანი გამოცდილება",
+"SQL პროცედურული ენის ცოდნა (PL/SQL-ს ცოდნა ჩაითვლება უპირატესობად)",
+"უპირატესობად ჩაითვლება Jasper, OBEEI, Qlick View -თან მუშაობის გამოცდილება",
+"ანალიტიკური აზროვნება და პრობლემის ლოგიკურად გადაჭრის უნარი",
+"მოტივირებულობა, ახლის ძიებისა და განვითარების ინიციატივა",
+"დროის სწორად განაწილებისა და ახლის სწრაფად ათვისების უნარები"
+],
+"offers": [
+"მუშაობის მოქნილი გრაფიკი",
+"კონკურენტული ანაზღაურება გამოცდილებისა და კვალიფიკაციის მიხედვით",
+"პერსონალური მონაცემების დამუშავების მიზანია კანდიდატის შესაბამისობის დადგენა არსებულ ან/და სამომავლო ვაკანსიის მოთხოვნებთან, დასაქმების თაობაზე გადაწყვეტილების მიღების…",
+"ასევე გაცნობებთ, რომ თქვენ უფლება გაქვთ მიიღოთ ინფორმაცია თქვენს შესახებ დამუშავებული მონაცემების თაობაზე, მოითხოვოთ მონაცემების გასწორება, განახლება, დამატება,…"
+]
+},
+"textLen": 2762
+},
+{
+"id": "dd6c1445773c",
+"title": "ნაშთებისა და მომარაგების მართვის ანალიტიკოსი",
+"company": "Carrefour Georgia",
+"logo": "https://jobs.ge/data/clients/logo_icon/2829.gif",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2027-01-15",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774658"
+},
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/506717"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/506717"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=774658",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"Excel"
+],
+"languages": [
+"ინგლისური",
+"ფრანგული"
+],
+"exp": null,
+"level": "Middle",
+"direction": "ოპერაციები / მიწოდება",
+"remote": "hybrid",
+"summary": {
+"about": "\" კარფური \" ფრანგული ბრენდია, რომლის ფრენჩაიზის მფლობელია \"Majid Al Futtaim Retail\", რომელიც სავაჭრო ცენტრების, საცალო ვაჭრობისა და გართობის სფეროს ერთ-ერთი ლიდერია მსოფლიოში. \"კარფურის\" მიზანია, მომხმარებელს მიაწოდოს მაღალი ხარისხის პროდუქციის უდიდესი…",
+"duties": [
+"პროდუქციის ნაშთების მუდმივი კონტროლი",
+"გაყიდვებისა და ნაშთების ანალიზი და დაგეგმარება",
+"მოთხოვნა-მიწოდების ანალიზის საფუძველზე საჭირო მარაგების განსაზღვრა",
+"მომარაგების პროცესის მართვა და ოპტიმალური შეკვეთების უზრუნველყოფა",
+"ურთიერთობა მომწოდებლებთან, ბრენდ მენეჯერებთან და გაყიდვების გუნდთან, გაყიდვებისა და შეკვეთების პროგნოზის შეთანხმება",
+"დეფიციტისა და ჭარბი მარაგების პრევენცია"
+],
+"reqs": [
+"უმაღლესი განათლება (სასურველია ბიზნესადმინისტრირების, ეკონომიკის, მათემატიკური მეცნიერებების მიმართულებით)",
+"Advanced Excel",
+"ანალიტიკური და ლოგიკური აზროვნება",
+"მონაცემების ანალიზისა და რაოდენობრივი ინფორმაციის დამუშავების უნარი",
+"ორგანიზებულობა და პრობლემების დამოუკიდებლად გადაჭრის უნარი",
+"დეტალებზე ორიენტირებულობა",
+"თუ თვლით, რომ თქვენი კვალიფიკაცია შეესაბამება ჩვენს მოთხოვნებს და გსურთ განვითარდეთ ჩვენს კომპანიაში, გთხოვთ, გამოგვიგზავნოთ თქვენი CV მისამართზე: recruitment-geo@maf.ae"
+],
+"offers": []
+},
+"textLen": 5669
+},
+{
+"id": "979e2b24d275",
+"title": "პორტფელური საკრედიტო რისკების ანალიტიკოსი",
+"company": "ტერაბანკი",
+"logo": "https://jobs.ge/data/clients/logo_icon/8265_logo_for_jobsge_8720517.gif",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2027-01-15",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774651"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=774651",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"SQL",
+"Excel",
+"Power BI",
+"Python",
+"IFRS",
+"სტატისტიკა"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 1,
+"level": "Junior",
+"direction": "რისკი / საკრედიტო",
+"remote": "remote",
+"summary": {
+"about": "\"ტერაბანკი\" აცხადებს ვაკანსიას პორტფელური საკრედიტო რისკების უფროსი ანალიტიკოსის თანამდებობაზე.",
+"duties": [
+"სხვადასხვა წყაროდან მონაცემების მოპოვება, დამუშავება, გაერთიანება და ანალიზი",
+"მონაცემთა ხარისხისა და სიზუსტის შემოწმება, შეუსაბამობების იდენტიფიცირება",
+"საკრედიტო პორტფელის ხარისხისა და საკრედიტო რისკის ძირითადი მაჩვენებლების ანალიზი სხვადასხვა სეგმენტისა და პროდუქტის ჭრილში",
+"ისტორიული მონაცემების ანალიზი, ტენდენციებისა და კანონზომიერებების გამოვლენა",
+"IFRS 9-ის ფარგლებში მოსალოდნელი საკრედიტო დანაკარგების (ECL) გაანგარიშების პროცესში მონაწილეობა და შედეგების ანალიზი",
+"საკრედიტო რისკის პარამეტრების (PD, LGD, EAD) შეფასებისთვის საჭირო მონაცემების მომზადება, მოდელების ტესტირებასა და განვითარებაში მონაწილეობა"
+],
+"reqs": [
+"უმაღლესი განათლება მათემატიკის, სტატისტიკის, ეკონომიკის, ფინანსების, კომპიუტერული მეცნიერებების ან სხვა მომიჯნავე მიმართულებით",
+"სასურველია მინიმუმ 1-წლიანი სამუშაო გამოცდილება მონაცემთა ანალიზის, ფინანსების ან საკრედიტო რისკების მიმართულებით",
+"სასურველია სტატისტიკური ანალიზის ძირითადი მეთოდების ცოდნა",
+"სასურველია საბანკო პროდუქტებისა და საკრედიტო რისკების მართვის ძირითადი პრინციპების ცოდნა",
+"ანალიტიკური და ლოგიკური აზროვნება",
+"მონაცემებთან და დიდი მოცულობის ინფორმაციასთან მუშაობის უნარი",
+"დეტალებზე ორიენტირებულობა და სიზუსტე"
+],
+"offers": [
+"მონაცემთა ანალიზისა და საკრედიტო რისკების მართვის საინტერესო პროექტებში ჩართულობას",
+"საკრედიტო რისკის შეფასებისა და სტატისტიკური მოდელირების მიმართულებით ცოდნის გაღრმავების შესაძლებლობას",
+"თანამედროვე ხელოვნური ინტელექტის (AI) ინსტრუმენტების გამოყენების შესაძლებლობას ანალიტიკური ამოცანების შესრულების, მოდელების განვითარებისა და სამუშაო პროცესების…",
+"გამოცდილ პროფესიონალებთან თანამშრომლობას",
+"პროფესიული და კარიერული განვითარების შესაძლებლობას"
+]
+},
+"textLen": 3062
+},
+{
+"id": "11dc004521ee",
+"title": "პორტფელური საკრედიტო რისკების უფროსი ანალიტიკოსი",
+"company": "ტერაბანკი",
+"logo": "https://jobs.ge/data/clients/logo_icon/8265_logo_for_jobsge_8720517.gif",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2027-01-15",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774649"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=774649",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"SQL",
+"Excel",
+"Power BI",
+"Python",
+"VBA",
+"DAX",
+"IFRS",
+"სტატისტიკა",
+"Machine Learning"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 2,
+"level": "Senior",
+"direction": "რისკი / საკრედიტო",
+"remote": "remote",
+"summary": {
+"about": "\"ტერაბანკი\" აცხადებს ვაკანსიას პორტფელური საკრედიტო რისკების უფროსი ანალიტიკოსის თანამდებობაზე.",
+"duties": [
+"დიდი მოცულობის მონაცემების დამუშავება და სიღრმისეული ანალიზი, ტენდენციების, კანონზომიერებებისა და რისკფაქტორების გამოვლენა",
+"საკრედიტო რისკის შეფასების რაოდენობრივი და სტატისტიკური მოდელების შემუშავება, განვითარება და ეფექტიანობის შეფასება",
+"განაცხადის სქორინგის მოდელების შემუშავება, განვითარება, კალიბრაცია და ტესტირება, ახალი პროგნოზირებადი ცვლადების იდენტიფიცირება და შეფასება",
+"IFRS 9-ის ფარგლებში მოსალოდნელი საკრედიტო დანაკარგების (ECL) გაანგარიშება, რეზერვირების მეთოდოლოგიის განვითარება და საკრედიტო რეზერვების ცვლილების გამომწვევი ფაქტორების…",
+"საკრედიტო რისკის პარამეტრების (PD, LGD, EAD) შეფასების მოდელების შემუშავება, განვითარება, კალიბრაცია და ტესტირება (Backtesting)",
+"საკრედიტო პორტფელის სტრეს-ტესტირების მეთოდოლოგიის განვითარება, სხვადასხვა მაკროეკონომიკური და ალტერნატიული სცენარის მოდელირება და მათი გავლენის შეფასება"
+],
+"reqs": [
+"უმაღლესი განათლება მათემატიკის, სტატისტიკის, ეკონომიკის, ფინანსების, კომპიუტერული მეცნიერებების ან სხვა მომიჯნავე მიმართულებით",
+"მინიმუმ 2-წლიანი სამუშაო გამოცდილება საკრედიტო რისკების მართვის, მონაცემთა ანალიზის, ფინანსური ან სტატისტიკური მოდელირების მიმართულებით",
+"SQL-ის მაღალ დონეზე ცოდნა და დიდი მოცულობის მონაცემთა ბაზებთან დამოუკიდებლად მუშაობის გამოცდილება",
+"Power BI-ის მაღალ დონეზე ცოდნა, მათ შორის DAX-ისა და მონაცემთა მოდელირების",
+"სტატისტიკური ანალიზისა და პროგნოზირების მეთოდების ცოდნა",
+"რაოდენობრივ ან სტატისტიკურ მოდელებთან მუშაობის გამოცდილება",
+"სასურველია მანქანური სწავლების (Machine Learning) მეთოდების ცოდნა"
+],
+"offers": [
+"ჯანმრთელობის დაზღვევას",
+"ექსკლუზიურ პირობებს ტერაბანკის საბანკო პროდუქტებზე",
+"გარემოს, სადაც ხელს შეგიწყობთ, იყო გამბედავი, წარმოაჩინო შენი უნარები, თამამად გამოხატო იდეები და ინიციატივები",
+"კომპლექსურ და მრავალფეროვან ანალიტიკურ პროექტებში ჩართულობას",
+"საკრედიტო რისკის მოდელებისა და მეთოდოლოგიების განვითარებაში უშუალო მონაწილეობას"
+]
+},
+"textLen": 3857
+},
+{
+"id": "730da76a70e1",
+"title": "ანაზღაურებადი სტაჟირება აუდიტის და მარწმუნებელი მომსახურება",
+"company": "BDO Georgia",
+"logo": "https://jobs.ge/data/clients/logo_icon/1383.gif",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2026-12-29",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774657"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=774657",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [],
+"languages": [],
+"exp": null,
+"level": "სტაჟირება",
+"direction": "აუდიტი",
+"remote": null,
+"summary": {
+"about": "კომპანია BDO Georgia აცხადებს ანაზღაურებად სტაჟირებას აუდიტის და მარწმუნებელი მომსახურების მიმართულებაში",
+"duties": [
+"BDO Georgia არის წამყვანი აუდიტორული და ბიზნეს საკონსულტაციო კომპანია, რომელიც 1999 წლიდან ოპერირებს საქართველოს ბაზარზე და კლიენტებს სთავაზობს ბიზნეს სერვისების ფართო…",
+"რეზიუმეების მიღების ბოლო ვადაა: 29.12.2026"
+],
+"reqs": [],
+"offers": []
+},
+"textLen": 708
+},
+{
+"id": "b99de4f90b91",
+"title": "მონაცემთა ანალიტიკოსი",
+"company": "ქუიდი ლიმიტედის ფილიალი საქართველოში",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/54809/eabb7fd1-6eb5-4d81-8f51-f827613066ad.png",
+"salary": {
+"from": 3000,
+"to": 4000,
+"cur": "₾"
+},
+"published": "2026-12-15",
+"deadline": "2027-01-13",
+"location": "თბილისი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/506672"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/506672"
+}
+],
+"url": "https://www.hr.ge/announcement/506672",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"SQL",
+"Power BI",
+"Tableau",
+"Python",
+"Looker",
+"CRM"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 1,
+"level": "Junior",
+"direction": "მონაცემები / BI",
+"remote": "hybrid",
+"summary": {
+"about": "Location: Tbilisi, Georgia (Hybrid) Salary: GEL 3,000–4,000 gross per month, depending on experience Quidie Limited is looking for a Data Analyst to investigate internal processes and develop automated monitoring across our lending operations. You will…",
+"duties": [
+"Review underwriting, CRM and operational workflows to identify process gaps, errors and cases where internal policies are not followed",
+"Own monitoring checks and carry out audits to make sure internal policies are followed",
+"Use SQL to investigate exceptions, identify root causes and assess their impact",
+"Work closely with teams to develop and maintain automated checks, reports and Power BI dashboards",
+"Help teams resolve issues and check that agreed fixes work",
+"Check data quality and document monitoring logic, findings and corrective actions"
+],
+"reqs": [],
+"offers": []
+},
+"textLen": 2075
+},
+{
+"id": "25391f1c93fb",
+"title": "ბიზნეს ანალიტიკოსი",
+"company": "Zexter",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/53911/268833ef-3b37-4974-965b-f6a0468c3555.png",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2027-01-13",
+"location": "თბილისი, საზღვარგარეთ",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/506734"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/506734"
+}
+],
+"url": "https://www.hr.ge/announcement/506734",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"API"
+],
+"languages": [],
+"exp": null,
+"level": "Middle",
+"direction": "ბიზნეს / სისტემური",
+"remote": "remote",
+"summary": {
+"about": "Zexter is an ambitious product building its own technological ecosystem in the iGaming space. We are developing our in-house platform, which is already live and actively operating, while also expanding our product line, allowing us to adapt quickly to market…",
+"duties": [
+"Requirements Gathering & Analysis: Collect, analyse and document business and functional requirements",
+"Business Process Analysis: Analyse existing business processes and platform workflows, identify gaps, bottlenecks and opportunities for improvement",
+"Functional Specifications: Translate business requirements into functional specifications, user stories, use cases, process diagrams and acceptance criteria",
+"Cross-functional Collaboration: Work closely with Product Managers, Engineering, QA and other stakeholders to clarify requirements, discuss technical solutions and…",
+"Documentation: Maintain clear and structured documentation of business processes, system requirements, integrations and product functionality"
+],
+"reqs": [
+"Proven experience as a Business Analyst in IT, preferably working with complex technological platforms",
+"Mandatory experience in the iGaming industry, with an understanding of its business processes, products and ecosystem",
+"Experience gathering, analysing and documenting business and functional requirements",
+"Strong knowledge of business process modelling, user stories, use cases, acceptance criteria and process documentation",
+"Experience working closely with Product Managers, Developers, QA and other cross-functional teams",
+"Understanding of APIs, system integrations, data flows and client-server architecture",
+"Strong analytical thinking, attention to detail and excellent communication skills"
+],
+"offers": [
+"Fully remote work",
+"Competitive salary",
+"Opportunity to work in a fast-growing international iGaming company",
+"Strong Development and Product teams",
+"Minimal bureaucracy and the opportunity to directly influence product quality"
+]
+},
+"textLen": 2674
+},
+{
+"id": "3d4808c5545b",
+"title": "უფროსი Power BI ინჟინერი / ანალიტიკური ინჟინერი",
+"company": "Bonapolia",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/53911/268833ef-3b37-4974-965b-f6a0468c3555.png",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2027-01-13",
+"location": "საქართველოს მაშტაბით",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/506728"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/506728"
+}
+],
+"url": "https://www.hr.ge/announcement/506728",
+"firstSeen": "2026-12-16T04:22+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"SQL",
+"Power BI",
+"Tableau",
+"Looker",
+"DWH",
+"Airflow",
+"Git",
+"API",
+"Cloud"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 5,
+"level": "Senior",
+"direction": "მონაცემები / BI",
+"remote": "remote",
+"summary": {
+"about": "Bonapolia is pleased to announce a vacancy for the position of Senior PowerBI Engineer/ Analytics Engineer We are looking for a Senior PowerBI Engineer/Senior Analytics Engineer (dbt, BigQuery) Language Proficiency: Upper-Intermediate Employment type: Full…",
+"duties": [
+"Build and maintain dbt data models on BigQuery, including data marts for reporting and AI agents",
+"Build and maintain Tableau and Lightdash dashboards and reports",
+"Investigate metric discrepancies and implement data quality checks",
+"Translate business requirements into data models and production reporting",
+"Technology Stack:SQL, dbt, Kimball, BigQuery / Snowflake / Redshift / Databricks, Tableau / Lightdash / Looker Studio / Power BI, Git, Claude Code, Cursor",
+"English check (15 minutes)"
+],
+"reqs": [
+"5+ years of experience in BI or analytics engineering",
+"Strong SQL and query optimization for large tables, including query plans, partitioning, clustering, incremental updates, and cost optimisation",
+"Production experience with dbt or similar tools",
+"Data modelling expertise: facts, dimensions, Kimball methodology, and layered architecture from raw data to marts",
+"Experience with BigQuery or another cloud data warehouse, such as Snowflake, Redshift, or Databricks",
+"Experience with BI tools such as Tableau, Lightdash, Looker Studio, or Power BI",
+"Daily use of Git and code reviews"
+],
+"offers": [
+"Model: B2B contract with Bonapolia - one contract, one monthly invoice",
+"Rate: negotiated per candidate seniority and client budget",
+"Payment: monthly invoice, paid on the same schedule the client pays us (30 days)",
+"Contract written under your country's law",
+"We handle the client-side paperwork: MSA, NDA, invoicing"
+]
+},
+"textLen": 3075
+},
 {
 "id": "30516055ec69",
 "title": "შიდა აუდიტორი",
@@ -18,7 +489,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774579",
 "firstSeen": "2026-12-15T14:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -62,7 +533,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506565",
 "firstSeen": "2026-12-15T14:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -102,69 +573,6 @@
 "textLen": 3399
 },
 {
-"id": "841deb785699",
-"title": "ბიუჯეტირებისა და რეპორტინგის უფროსი ანალიტიკოსი",
-"company": "ჯიაიჯი ჰოლდინგი",
-"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/16899/706c506c-425d-4d5f-979c-d680d9ae096b.png",
-"salary": null,
-"published": "2026-12-15",
-"deadline": "2026-12-31",
-"location": "თბილისი",
-"sources": [
-{
-"site": "hr.ge",
-"url": "https://www.hr.ge/announcement/506662"
-},
-{
-"site": "cv.ge",
-"url": "https://www.cv.ge/announcement/506662"
-}
-],
-"url": "https://www.hr.ge/announcement/506662",
-"firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
-"skills": [
-"Excel"
-],
-"languages": [
-"ინგლისური",
-"რუსული"
-],
-"exp": 3,
-"level": "Senior",
-"direction": "მონაცემები / BI",
-"remote": null,
-"summary": {
-"about": "შპს „ჯიაიჯი ჰოლდინგი“ აცხადებს ვაკანსიას ბიუჯეტირებისა და რეპორტინგის უფროსი ანალიტიკოსის ვაკანტურ პოზიციაზე.",
-"duties": [
-"ჰოლდინგის კომპანიების ყოველთვიური, კვარტალური, წლიური, მენეჯერული რეპორტების მომზადება, ბიუჯეტთან და წინა პერიოდებთან გადახრების ანალიზი",
-"ჰოლდინგში შემავალი კომპანიების ყოველთვიური, წლიური ბიუჯეტების მომზადება, ანალიზი",
-"ანგარიშგებებისა და ანალიზისთვის საჭირო ინფორმაციის მოპოვება სხვა განყოფილებებიდან",
-"პარტნიორი კომპანიებიდან ანგარიშგებებისა და ანალიზისთვის საჭირო ინფორმაციის მოპოვება",
-"ანგარიშგებისთვის საჭირო ახალი ფორმების/მოდელების დანერგვა",
-"ჰოლდინგში შემავალ კომპანიებში არსებული მიმდინარე პროექტების მონიტორინგი"
-],
-"reqs": [
-"ბაკალავრის ხარისხი ფინანსების, აუდიტის ან ზოგადი მენეჯმენტის განხრით",
-"მინიმუმ 3 წლიანი გამოცდილება ბიუჯეტირების ან რეპორტინგის სფეროში",
-"Microsoft Office პროგრამების კარგად ცოდნა, განსაკუთრებით მნიშვნელოვანია Excel-ის ცოდნა",
-"ინგლისური და რუსული ენების სრულყოფილად ცოდნა",
-"დეტალებზე ორიენტირებულობა",
-"ორგანიზებულობა",
-"ანალიტიკური და ლოგიკური აზროვნების უნარი"
-],
-"offers": [
-"სამუშაო განრიგი: ორშაბათი - პარასკევი, 09:30-18:30, ერთ საათიანი შესვენება",
-"ოფისი მდებარეობს: თბილისი, ალ.ყაზბეგის გამზირი 2ა / პეკინის გამზირი 34",
-"ბენეფიტები: ჯანმრთელობის დაზღვევა, მობილურის ლიმიტი, საწევროს დაფინანსება Snap Fitness-ში",
-"განცხადების სრული ტექსტის სანახავად და სააპლიკაციო ფორმის შესავსებად, გთხოვთ, მიჰყვეთ ბმულს: https://cleverstaff.net/i/vacancy-CCWXHQ",
-"განცხადებების მიღების ბოლო ვადა: 31.12.2026"
-]
-},
-"textLen": 2883
-},
-{
 "id": "7ba76a6adffb",
 "title": "ბიუჯეტირებისა და რეპორტინგის უმცროსი ანალიტიკოსი",
 "company": "ჯიაიჯი ჰოლდინგი",
@@ -181,11 +589,15 @@
 {
 "site": "cv.ge",
 "url": "https://www.cv.ge/announcement/506669"
+},
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774729"
 }
 ],
 "url": "https://www.hr.ge/announcement/506669",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -228,6 +640,73 @@
 "textLen": 2661
 },
 {
+"id": "841deb785699",
+"title": "ბიუჯეტირებისა და რეპორტინგის უფროსი ანალიტიკოსი",
+"company": "ჯიაიჯი ჰოლდინგი",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/16899/706c506c-425d-4d5f-979c-d680d9ae096b.png",
+"salary": null,
+"published": "2026-12-15",
+"deadline": "2026-12-31",
+"location": "თბილისი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/506662"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/506662"
+},
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=774732"
+}
+],
+"url": "https://www.hr.ge/announcement/506662",
+"firstSeen": "2026-11-07T14:02+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"Excel"
+],
+"languages": [
+"ინგლისური",
+"რუსული"
+],
+"exp": 3,
+"level": "Senior",
+"direction": "მონაცემები / BI",
+"remote": null,
+"summary": {
+"about": "შპს „ჯიაიჯი ჰოლდინგი“ აცხადებს ვაკანსიას ბიუჯეტირებისა და რეპორტინგის უფროსი ანალიტიკოსის ვაკანტურ პოზიციაზე.",
+"duties": [
+"ჰოლდინგის კომპანიების ყოველთვიური, კვარტალური, წლიური, მენეჯერული რეპორტების მომზადება, ბიუჯეტთან და წინა პერიოდებთან გადახრების ანალიზი",
+"ჰოლდინგში შემავალი კომპანიების ყოველთვიური, წლიური ბიუჯეტების მომზადება, ანალიზი",
+"ანგარიშგებებისა და ანალიზისთვის საჭირო ინფორმაციის მოპოვება სხვა განყოფილებებიდან",
+"პარტნიორი კომპანიებიდან ანგარიშგებებისა და ანალიზისთვის საჭირო ინფორმაციის მოპოვება",
+"ანგარიშგებისთვის საჭირო ახალი ფორმების/მოდელების დანერგვა",
+"ჰოლდინგში შემავალ კომპანიებში არსებული მიმდინარე პროექტების მონიტორინგი"
+],
+"reqs": [
+"ბაკალავრის ხარისხი ფინანსების, აუდიტის ან ზოგადი მენეჯმენტის განხრით",
+"მინიმუმ 3 წლიანი გამოცდილება ბიუჯეტირების ან რეპორტინგის სფეროში",
+"Microsoft Office პროგრამების კარგად ცოდნა, განსაკუთრებით მნიშვნელოვანია Excel-ის ცოდნა",
+"ინგლისური და რუსული ენების სრულყოფილად ცოდნა",
+"დეტალებზე ორიენტირებულობა",
+"ორგანიზებულობა",
+"ანალიტიკური და ლოგიკური აზროვნების უნარი"
+],
+"offers": [
+"სამუშაო განრიგი: ორშაბათი - პარასკევი, 09:30-18:30, ერთ საათიანი შესვენება",
+"ოფისი მდებარეობს: თბილისი, ალ.ყაზბეგის გამზირი 2ა / პეკინის გამზირი 34",
+"ბენეფიტები: ჯანმრთელობის დაზღვევა, მობილურის ლიმიტი, საწევროს დაფინანსება Snap Fitness-ში",
+"განცხადების სრული ტექსტის სანახავად და სააპლიკაციო ფორმის შესავსებად, გთხოვთ, მიჰყვეთ ბმულს: https://cleverstaff.net/i/vacancy-CCWXHQ",
+"განცხადებების მიღების ბოლო ვადა: 31.12.2026"
+]
+},
+"textLen": 2883
+},
+{
 "id": "9d9b01ad3e16",
 "title": "SME საკრედიტო ანალიტიკოსი - ქუთაისის ფილიალი",
 "company": "თიბისი",
@@ -248,7 +727,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000166943251",
 "firstSeen": "2026-12-15T00:52+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -308,7 +787,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506580",
 "firstSeen": "2026-11-11T15:52+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -360,7 +839,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774205",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -420,7 +899,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774070",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -453,7 +932,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774264",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -492,7 +971,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506315",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -536,7 +1015,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000166611784",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -592,7 +1071,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774184",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -631,7 +1110,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506330",
 "firstSeen": "2026-11-28T16:59+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -684,7 +1163,7 @@
 ],
 "url": "https://www.myjobs.ge/ka/vacancy/32709",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -737,7 +1216,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774197",
 "firstSeen": "2026-11-14T15:28+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -772,7 +1251,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774263",
 "firstSeen": "2026-11-11T15:52+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -807,7 +1286,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773857",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -864,7 +1343,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773823",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -918,7 +1397,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773849",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -963,7 +1442,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773580",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1002,7 +1481,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773665",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1058,7 +1537,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506118",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1117,7 +1596,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506087",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1172,7 +1651,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773437",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1210,7 +1689,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773415",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1251,7 +1730,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506595",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1302,7 +1781,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773048",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1342,7 +1821,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773067",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1401,7 +1880,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773165",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1463,7 +1942,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000165688044",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1525,7 +2004,7 @@
 ],
 "url": "https://www.hr.ge/announcement/505712",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1577,7 +2056,7 @@
 "url": "https://www.myjobs.ge/ka/vacancy/32553",
 "firstSeen": "2026-12-07T19:20+04:00",
 "lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
+"active": false,
 "skills": [],
 "languages": [],
 "exp": null,
@@ -1609,7 +2088,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773201",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1644,65 +2123,6 @@
 "textLen": 2140
 },
 {
-"id": "ca6752387346",
-"title": "Oracle მონაცემთა ბაზის დეველოპერი/რეპორტინგის სპეციალისტი",
-"company": "მაგთიკომი",
-"logo": "https://jobs.ge/data/clients/logo_icon/3182_magti_9951230.gif",
-"salary": null,
-"published": "2026-12-06",
-"deadline": "2027-01-06",
-"location": "თბილისი",
-"sources": [
-{
-"site": "jobs.ge",
-"url": "https://jobs.ge/ge/?view=jobs&id=772942"
-}
-],
-"url": "https://jobs.ge/ge/?view=jobs&id=772942",
-"firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
-"skills": [
-"SQL",
-"ETL",
-"DWH",
-"Oracle"
-],
-"languages": [
-"ინგლისური"
-],
-"exp": 3,
-"level": "Middle",
-"direction": "მონაცემები / BI",
-"remote": null,
-"summary": {
-"about": "შპს \"მაგთიკომი\" აცხადებს ვაკანსიას Oracle-ის მონაცემთა ბაზის დეველოპერის/რეპორტინგის სპეციალისტის პოზიციაზე. დასაქმებულს მოუწევს დიდი მოცულობის მონაცემებთან გაცნობა, მუშაობა, მათი მხარდაჭერა და განვითარება.",
-"duties": [
-"პერიოდული და Ad Hoc რეპორტების მომზადება/ანალიზი",
-"ETL პროცესების შექმნა/ცვლილება/მონიტორინგი",
-"Data Warehouse პროექტში მონაწილეობა",
-"სხვადასხვა ვიზუალიზაციის ხელსაწყოების გამოყენებით რეპორტების აწყობა, ავტომატიზაცია, ოპტიმიზაცია",
-"მონაცემების შესწავლა (საჭიროების შემთხვევაში შესაბამის პირებთან კომუნიკაცია)"
-],
-"reqs": [
-"უმაღლესი განათლება ინფორმაციული ტექნოლოგიების ან ტექნიკური სპეციალობების მიმართულებით",
-"მონაცემთა რელაციურ ბაზებთან (Oracle, MS SQL და ა.შ.) მუშაობის მინიმუმ 3 წლიანი გამოცდილება",
-"SQL პროცედურული ენის ცოდნა (PL/SQL-ს ცოდნა ჩაითვლება უპირატესობად)",
-"უპირატესობად ჩაითვლება Jasper, OBEEI, Qlick View -თან მუშაობის გამოცდილება",
-"ანალიტიკური აზროვნება და პრობლემის ლოგიკურად გადაჭრის უნარი",
-"მოტივირებულობა, ახლის ძიებისა და განვითარების ინიციატივა",
-"დროის სწორად განაწილებისა და ახლის სწრაფად ათვისების უნარები"
-],
-"offers": [
-"მუშაობის მოქნილი გრაფიკი",
-"კონკურენტული ანაზღაურება გამოცდილებისა და კვალიფიკაციის მიხედვით",
-"პერსონალური მონაცემების დამუშავების მიზანია კანდიდატის შესაბამისობის დადგენა არსებულ ან/და სამომავლო ვაკანსიის მოთხოვნებთან, დასაქმების თაობაზე გადაწყვეტილების მიღების…",
-"ასევე გაცნობებთ, რომ თქვენ უფლება გაქვთ მიიღოთ ინფორმაცია თქვენს შესახებ დამუშავებული მონაცემების თაობაზე, მოითხოვოთ მონაცემების გასწორება, განახლება, დამატება,…"
-]
-},
-"textLen": 2762
-},
-{
 "id": "fa5dc8a08c6b",
 "title": "ფინანსური რისკების ანალიტიკოსი",
 "company": "Hash Bank",
@@ -1719,7 +2139,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772806",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1787,7 +2207,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772813",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1854,7 +2274,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772729",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1904,7 +2324,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772673",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1937,7 +2357,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772872",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1998,7 +2418,7 @@
 ],
 "url": "https://www.hr.ge/announcement/505556",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2051,7 +2471,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772510",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2109,7 +2529,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772552",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2145,7 +2565,7 @@
 ],
 "url": "https://www.hr.ge/announcement/505329",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2191,7 +2611,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000164975319",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2332,7 +2752,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772284",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -2367,7 +2787,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772028",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -2402,7 +2822,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772027",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -2445,7 +2865,7 @@
 ],
 "url": "https://www.hr.ge/announcement/505292",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -2498,7 +2918,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772014",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -2550,7 +2970,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771888",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2654,7 +3074,7 @@
 "url": "https://www.myjobs.ge/ka/vacancy/32245",
 "firstSeen": "2026-11-12T16:42+04:00",
 "lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
+"active": false,
 "skills": [
 "SQL",
 "Excel",
@@ -2742,7 +3162,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771442",
 "firstSeen": "2026-11-30T19:27+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2801,7 +3221,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771455",
 "firstSeen": "2026-11-30T19:27+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -2910,7 +3330,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504770",
 "firstSeen": "2026-11-09T16:52+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -2955,7 +3375,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771454",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3012,7 +3432,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771268",
 "firstSeen": "2026-11-27T21:38+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3045,7 +3465,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770987",
 "firstSeen": "2026-11-27T17:51+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "სტატისტიკა"
@@ -3096,7 +3516,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504609",
 "firstSeen": "2026-11-27T17:51+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3210,7 +3630,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504266",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3265,7 +3685,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770874",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3303,7 +3723,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770829",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -3338,7 +3758,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770815",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3371,7 +3791,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770814",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3408,7 +3828,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503996",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -3470,7 +3890,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504219",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3676,7 +4096,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770591",
 "firstSeen": "2026-11-25T18:22+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3871,7 +4291,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770515",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3904,7 +4324,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770359",
 "firstSeen": "2026-11-24T23:04+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3962,7 +4382,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503601",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4014,7 +4434,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503900",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SAP",
@@ -4180,7 +4600,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=769810",
 "firstSeen": "2026-11-20T16:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4237,7 +4657,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=769808",
 "firstSeen": "2026-11-20T16:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4297,7 +4717,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503426",
 "firstSeen": "2026-11-20T16:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4362,7 +4782,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503427",
 "firstSeen": "2026-11-20T16:53+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4403,61 +4823,6 @@
 "textLen": 2725
 },
 {
-"id": "59e5e007977a",
-"title": "საშუალო დონის PSP ფინანსური ანალიტიკოსი",
-"company": "TAZE Technologies",
-"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/44360/576f90b5-7f75-4177-b014-ef5cbb336249.png",
-"salary": null,
-"published": "2026-11-19",
-"deadline": "2026-12-18",
-"location": "თბილისი",
-"sources": [
-{
-"site": "hr.ge",
-"url": "https://www.hr.ge/announcement/503380"
-},
-{
-"site": "cv.ge",
-"url": "https://www.cv.ge/announcement/503380"
-}
-],
-"url": "https://www.hr.ge/announcement/503380",
-"firstSeen": "2026-11-19T17:06+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
-"skills": [
-"Excel",
-"Power Query"
-],
-"languages": [
-"ინგლისური"
-],
-"exp": 2,
-"level": "Middle",
-"direction": "ფინანსური",
-"remote": "hybrid",
-"summary": {
-"about": "Are you looking for a space for innovation, diversity, and self-development? Then Tazetec has the right challenge for you!",
-"duties": [
-"Tazetec is pleased to announce a vacancy for the position of Middle Finance PSP Analyst",
-"Experience in a similar position for 2+ years",
-"Attention to detail and a structured approach to completing your deliverables, with a high level of accuracy",
-"Good analytical skills and readiness to learn fast",
-"Team player with well-developed communication skills, both verbal and written",
-"Able to work to a deadline, flex with any plan changes, and flag any potential conflicting priorities"
-],
-"reqs": [],
-"offers": [
-"Inspiring and diverse culture surrounded by experienced and enthusiastic colleagues",
-"Flexible working hours to ensure your work-life balance",
-"Star players/Top Salary policy",
-"Unlimited paid vacation days",
-"An attractive package of medical insurance"
-]
-},
-"textLen": 3181
-},
-{
 "id": "b0a6af052060",
 "title": "საშუალო დონის ანგარიშსწორებების შეჯერების ანალიტიკოსი",
 "company": "TAZE Technologies",
@@ -4478,7 +4843,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503379",
 "firstSeen": "2026-11-19T17:06+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -4511,6 +4876,61 @@
 ]
 },
 "textLen": 3184
+},
+{
+"id": "59e5e007977a",
+"title": "საშუალო დონის PSP ფინანსური ანალიტიკოსი",
+"company": "TAZE Technologies",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/44360/576f90b5-7f75-4177-b014-ef5cbb336249.png",
+"salary": null,
+"published": "2026-11-19",
+"deadline": "2026-12-18",
+"location": "თბილისი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/503380"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/503380"
+}
+],
+"url": "https://www.hr.ge/announcement/503380",
+"firstSeen": "2026-11-19T17:06+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"Excel",
+"Power Query"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 2,
+"level": "Middle",
+"direction": "ფინანსური",
+"remote": "hybrid",
+"summary": {
+"about": "Are you looking for a space for innovation, diversity, and self-development? Then Tazetec has the right challenge for you!",
+"duties": [
+"Tazetec is pleased to announce a vacancy for the position of Middle Finance PSP Analyst",
+"Experience in a similar position for 2+ years",
+"Attention to detail and a structured approach to completing your deliverables, with a high level of accuracy",
+"Good analytical skills and readiness to learn fast",
+"Team player with well-developed communication skills, both verbal and written",
+"Able to work to a deadline, flex with any plan changes, and flag any potential conflicting priorities"
+],
+"reqs": [],
+"offers": [
+"Inspiring and diverse culture surrounded by experienced and enthusiastic colleagues",
+"Flexible working hours to ensure your work-life balance",
+"Star players/Top Salary policy",
+"Unlimited paid vacation days",
+"An attractive package of medical insurance"
+]
+},
+"textLen": 3181
 },
 {
 "id": "281387ce7f26",
@@ -4546,6 +4966,61 @@
 "textLen": 208
 },
 {
+"id": "868a66482642",
+"title": "კიბერუსაფრთხეების ინფორმაციის ანალიტიკოსი",
+"company": "SupportYourApp",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/53911/268833ef-3b37-4974-965b-f6a0468c3555.png",
+"salary": null,
+"published": "2026-11-18",
+"deadline": "2027-01-13",
+"location": "ბათუმი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/503236"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/503236"
+}
+],
+"url": "https://www.hr.ge/announcement/503236",
+"firstSeen": "2026-11-18T20:42+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
+"active": true,
+"skills": [
+"ETL",
+"API"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": 1,
+"level": "Junior",
+"direction": "კიბერუსაფრთხოება",
+"remote": "remote",
+"summary": {
+"about": "SupportYourApp is pleased to announce a vacancy for the position of Cyber Threat Intelligence Analyst (remote, global) Who we are? SupportYourApp is a global Intelligent Support-as-a-Service leader, collaborating with top-tier tech companies like Mastercard,…",
+"duties": [
+"Monitor designated forums and dark web marketplaces to identify relevant data breaches, leaks, malware samples, and other cyber threats",
+"Download, securely store, convert, and upload relevant leaked data to the Data Breach platform, ensuring proper formatting, categorization, and tagging",
+"Serve as the first assignee for customer support tickets and operational issues",
+"Investigate and resolve routine requests, including new site and Telegram channel additions, missing content, no-content issues, and site volume anomalies",
+"Escalate complex issues requiring methodology decisions or cross-team coordination to Tier 2",
+"At least 1-2 years of experience in information security or a similar role"
+],
+"reqs": [],
+"offers": [
+"Fixed schedule: Sunday–Thursday, 09:00–18:00 (Asia/Jerusalem, GMT+2)",
+"Opportunity to cooperate fully remotely",
+"Inclusive international environment",
+"Compensation in USD",
+"Rewards for referring friends"
+]
+},
+"textLen": 3677
+},
+{
 "id": "a81ff8db3486",
 "title": "სისტემური ანალიტიკოსი",
 "company": "NOVACARD",
@@ -4566,7 +5041,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503264",
 "firstSeen": "2026-11-18T20:42+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -4610,61 +5085,6 @@
 "textLen": 3141
 },
 {
-"id": "868a66482642",
-"title": "კიბერუსაფრთხეების ინფორმაციის ანალიტიკოსი",
-"company": "SupportYourApp",
-"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/53911/268833ef-3b37-4974-965b-f6a0468c3555.png",
-"salary": null,
-"published": "2026-11-18",
-"deadline": "2026-12-17",
-"location": "ბათუმი",
-"sources": [
-{
-"site": "hr.ge",
-"url": "https://www.hr.ge/announcement/503236"
-},
-{
-"site": "cv.ge",
-"url": "https://www.cv.ge/announcement/503236"
-}
-],
-"url": "https://www.hr.ge/announcement/503236",
-"firstSeen": "2026-11-18T20:42+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
-"skills": [
-"ETL",
-"API"
-],
-"languages": [
-"ინგლისური"
-],
-"exp": 1,
-"level": "Junior",
-"direction": "კიბერუსაფრთხოება",
-"remote": "remote",
-"summary": {
-"about": "SupportYourApp is pleased to announce a vacancy for the position of Cyber Threat Intelligence Analyst (remote, global) Who we are? SupportYourApp is a global Intelligent Support-as-a-Service leader, collaborating with top-tier tech companies like Mastercard,…",
-"duties": [
-"Monitor designated forums and dark web marketplaces to identify relevant data breaches, leaks, malware samples, and other cyber threats",
-"Download, securely store, convert, and upload relevant leaked data to the Data Breach platform, ensuring proper formatting, categorization, and tagging",
-"Serve as the first assignee for customer support tickets and operational issues",
-"Investigate and resolve routine requests, including new site and Telegram channel additions, missing content, no-content issues, and site volume anomalies",
-"Escalate complex issues requiring methodology decisions or cross-team coordination to Tier 2",
-"At least 1-2 years of experience in information security or a similar role"
-],
-"reqs": [],
-"offers": [
-"Fixed schedule: Sunday–Thursday, 09:00–18:00 (Asia/Jerusalem, GMT+2)",
-"Opportunity to cooperate fully remotely",
-"Inclusive international environment",
-"Compensation in USD",
-"Rewards for referring friends"
-]
-},
-"textLen": 3677
-},
-{
 "id": "c24e8dfc5e3b",
 "title": "ქიმიკოს-ანალიტიკოსი",
 "company": "გლობალტესტი",
@@ -4681,7 +5101,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=769155",
 "firstSeen": "2026-11-18T17:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -4733,7 +5153,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=769148",
 "firstSeen": "2026-11-18T17:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4922,7 +5342,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=768937",
 "firstSeen": "2026-11-17T17:26+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4966,7 +5386,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503001",
 "firstSeen": "2026-11-17T17:26+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -5031,7 +5451,7 @@
 ],
 "url": "https://www.hr.ge/announcement/502990",
 "firstSeen": "2026-11-17T17:26+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -5137,7 +5557,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=768755",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -5325,7 +5745,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=768512",
 "firstSeen": "2026-11-10T03:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -5655,7 +6075,7 @@
 "url": "https://jobs.ge/ge/?view=jobs&id=767999",
 "firstSeen": "2026-11-13T16:12+04:00",
 "lastSeen": "2026-12-15T14:53+04:00",
-"active": true,
+"active": false,
 "skills": [
 "Excel",
 "1C",
@@ -5834,7 +6254,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000161232145",
 "firstSeen": "2026-11-12T16:42+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -6260,7 +6680,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=767215",
 "firstSeen": "2026-11-10T16:39+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -6431,7 +6851,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000160610654",
 "firstSeen": "2026-11-09T21:47+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -9333,7 +9753,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000156505414",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -10406,7 +10826,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/743999956340743",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-15T14:53+04:00",
+"lastSeen": "2026-12-16T04:22+04:00",
 "active": true,
 "skills": [
 "Excel"
