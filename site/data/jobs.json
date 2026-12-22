@@ -1,6 +1,158 @@
 {
-"updated": "2026-12-22T01:44+04:00",
+"updated": "2026-12-22T15:36+04:00",
 "jobs": [
+{
+"id": "e3f9c0a29213",
+"title": "IT ბიზნეს ანალიტიკოსი",
+"company": "Asterbit",
+"logo": "https://jobs.ge/data/clients/logo_icon/21981_ASTERBIT_3536427.gif",
+"salary": null,
+"published": "2026-12-22",
+"deadline": "2027-01-22",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=775753"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=775753",
+"firstSeen": "2026-12-22T15:36+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
+"active": true,
+"skills": [],
+"languages": [],
+"exp": null,
+"level": "Middle",
+"direction": "ბიზნეს / სისტემური",
+"remote": null,
+"summary": {
+"about": "ასტერბიტი აცხადებს ვაკანსიას პოზიციაზე - IT ბიზნეს ანალიტიკოსი",
+"duties": [
+"https://hel-ai.com/apply/pCPnaeuc"
+],
+"reqs": [],
+"offers": []
+},
+"textLen": 204
+},
+{
+"id": "7b0eeac6e585",
+"title": "ფინანსური და მარეგულირებელი ანგარიშგების განყოფილების სპეციალისტი / უმცროსი სპეციალისტი",
+"company": "ენერგო-პრო ჯორჯია ჰოლდინგი",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/45118/5aa3020e-218d-42bd-8476-631b77045632.png",
+"salary": null,
+"published": "2026-12-22",
+"deadline": "2026-12-30",
+"location": "თბილისი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/507527"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/507527"
+}
+],
+"url": "https://www.hr.ge/announcement/507527",
+"firstSeen": "2026-12-22T15:36+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
+"active": true,
+"skills": [
+"Excel",
+"IFRS"
+],
+"languages": [
+"ინგლისური"
+],
+"exp": null,
+"level": "Junior",
+"direction": "მონაცემები / BI",
+"remote": null,
+"summary": {
+"about": "პოზიციების დასახელება: ფინანსური და მარეგულირებელი ანგარიშგების განყოფილების სპეციალისტი და უმცროსი სპეციალისტი სამუშაო ადგილი: თბილისი/სათაო ოფისი განაცხადის წარდგენის ბოლო ვადა: 30 დეკემბერი, 2026 წ. სს „ენერგო-პრო ჯორჯია ჰოლდინგი” აცხადებს კონკურსს…",
+"duties": [
+"დიდი მოცულობის ფინანსური მონაცემების დამუშავება/ანალიზი",
+"მონაწილეობა მიიღოს კომპანიის ფინანსური ანგარიშგების მომზადებაში ფასს-ს მოთხოვნების მიხედვით და მენეჯმენტისთვის შედეგების ახსნაში",
+"მოამზადოს მონაცემები საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისიისათვის და სხვა სახელმწიფო სტრუქტურებისათვის",
+"მონაწილეობა მიიღოს წლიური ფინანსური ანგარიშგებების აუდიტის პროცესში",
+"კოორდინაცია გაუწიოს სხვადასხვა სტრუქტურული ერთეულებიდან მონაცემების მიღება/დამუშავებას"
+],
+"reqs": [
+"უმაღლესი განათლება ფინანსების მიმართულებით",
+"სამუშაო გამოცდილება ფინანსური მიმართულებით",
+"სავალდებულოა Excel-ის მაღალ დონეზე ცოდნა",
+"აუცილებელია ინგლისური ენის მაღალ დონეზე ცოდნა",
+"ანალიტიკური აზროვნების წერილობით გადმოცემის უნარი",
+"შეზღუდულ დროში დიდი მოცულობის სამუშაოსთან გამკლავების უნარი",
+"დეტალებზე კონცეტრირებულობა და გუნდური მუშაობის უნარი"
+],
+"offers": []
+},
+"textLen": 2128
+},
+{
+"id": "56508055e415",
+"title": "უფროსი შიდა აუდიტორი",
+"company": "ჯიაიჯი ჰოლდინგი",
+"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/16899/706c506c-425d-4d5f-979c-d680d9ae096b.png",
+"salary": null,
+"published": "2026-12-22",
+"deadline": "2027-01-08",
+"location": "თბილისი",
+"sources": [
+{
+"site": "hr.ge",
+"url": "https://www.hr.ge/announcement/507493"
+},
+{
+"site": "cv.ge",
+"url": "https://www.cv.ge/announcement/507493"
+},
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=775767"
+}
+],
+"url": "https://www.hr.ge/announcement/507493",
+"firstSeen": "2026-11-07T14:02+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
+"active": true,
+"skills": [
+"Excel"
+],
+"languages": [
+"ინგლისური",
+"რუსული"
+],
+"exp": 3,
+"level": "Senior",
+"direction": "აუდიტი",
+"remote": null,
+"summary": {
+"about": "შპს ,,ჯიაიჯი ჰოლდინგის“ შვილობილი კომპანია სს ,,რისკების მართვისა და სადაზღვევო კომპანია გლობალ ბენეფიტს ჯორჯია'' აცხადებს ვაკანსიას უფროსი შიდა აუდიტორის თანამდებობაზე.",
+"duties": [
+"შიდა აუდიტის ერთიანი პოლიტიკისა და სისტემის შესაბამისად სამოქმედო გეგმების შემუშავება და აღსრულების უზრუნველყოფა",
+"რისკებზე დაფუძნებული აუდიტის გეგმების შემუშავება, შეთანხმება და მათი აღსრულების უზრუნველყოფა",
+"კომპანიაში რისკების გამოვლენა-ანალიზი და შიდა კონტროლის სისტემის ეფექტურობის შეფასება",
+"მარეგულირებელი ნორმატიული აქტების, შიდა დებულებების, პოლიტიკებისა და სხვა რეგულაციების მოთხოვნათა შესრულების უზრუნველყოფის სისტემის შემუშავება",
+"შიდა ორგანიზაციული პროცესების ანალიზი, ეფექტიანობის შეფასება, გაუმჯობესების მიზნით რეკომენდაციების გაცემა და შემდგომი აღსრულების მონიტორინგი",
+"ანგარიშგებებისა და პრეზენტაციების მომზადება დაინტერესებულ მხარეებთან წარსადგენად"
+],
+"reqs": [
+"ბაკალავრის ან მაგისტრის ხარისხი ბიზნეს ადმინისტრირების, ფინანსების ან აუდიტის მიმართულებით",
+"არანაკლებ 3-წლიანი მუშაობის გამოცდილება აუდიტის მიმართულებით",
+"აუცილებელია ინგლისური ენის ძალიან კარგად ცოდნა, სასურველია რუსული ენის საკომუნიკაციო დონეზე ცოდნა",
+"MS Office სტანდარტული პროგრამების ძალიან კარგად ცოდნა",
+"ERP სისტემებთან მუშაობის გამოცდილება",
+"შიდა აუდიტის მიმართულებით მუშაობის გამოცდილება",
+"შიდა აუდიტის საერთაშორისო სტანდარტების ცოდნა"
+],
+"offers": []
+},
+"textLen": 2990
+},
 {
 "id": "ed8a8f04e21f",
 "title": "მონაცემთა ანალიტიკოსი",
@@ -22,7 +174,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507440",
 "firstSeen": "2026-12-21T21:11+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -72,7 +224,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775632",
 "firstSeen": "2026-12-21T21:11+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -107,7 +259,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775700",
 "firstSeen": "2026-12-21T21:11+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -159,7 +311,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775608",
 "firstSeen": "2026-12-21T15:48+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -196,7 +348,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000168216609",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -239,6 +391,39 @@
 "textLen": 4481
 },
 {
+"id": "f0cb4ec3ebfc",
+"title": "ანალიტიკოსი - რეგიონალური კორპორატიული კლიენტების მომსახურების განყოფილება",
+"company": "თიბისი",
+"logo": "https://static.tnet.ge/myjobs/company/36.jpg?v=2",
+"salary": null,
+"published": "2026-12-21",
+"deadline": "2027-01-20",
+"location": "თბილისი",
+"sources": [
+{
+"site": "myjobs.ge",
+"url": "https://www.myjobs.ge/ka/vacancy/32999"
+}
+],
+"url": "https://www.myjobs.ge/ka/vacancy/32999",
+"firstSeen": "2026-11-07T14:02+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
+"active": true,
+"skills": [],
+"languages": [],
+"exp": null,
+"level": "Middle",
+"direction": "რისკი / საკრედიტო",
+"remote": null,
+"summary": {
+"about": "დეტალური ინფორმაციისთვის გადადით ბმულზე",
+"duties": [],
+"reqs": [],
+"offers": []
+},
+"textLen": 39
+},
+{
 "id": "344f82b01c16",
 "title": "უფროსი ფინანსური ანალიტიკოსი",
 "company": "ტერა ლიზინგი",
@@ -255,7 +440,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775370",
 "firstSeen": "2026-12-18T22:12+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "IFRS",
@@ -308,7 +493,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775227",
 "firstSeen": "2026-12-18T14:32+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -343,7 +528,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775251",
 "firstSeen": "2026-11-10T16:39+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -376,7 +561,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775108",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -409,7 +594,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774976",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -448,7 +633,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506934",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -499,7 +684,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000167443639",
 "firstSeen": "2026-12-16T19:23+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -556,7 +741,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774784",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -623,7 +808,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774658",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -676,7 +861,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774651",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -739,7 +924,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774649",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -805,7 +990,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774657",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -849,7 +1034,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506672",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -902,7 +1087,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506734",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "API"
@@ -961,7 +1146,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506728",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1027,7 +1212,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774579",
 "firstSeen": "2026-12-15T14:53+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1071,7 +1256,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506565",
 "firstSeen": "2026-12-15T14:53+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1131,7 +1316,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506735",
 "firstSeen": "2026-11-18T20:42+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "ETL",
@@ -1190,7 +1375,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506669",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1257,7 +1442,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506662",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1320,7 +1505,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000166943251",
 "firstSeen": "2026-12-15T00:52+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1428,7 +1613,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774205",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1488,7 +1673,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774070",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1521,7 +1706,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774264",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1560,7 +1745,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000166611784",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1660,7 +1845,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774184",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1699,7 +1884,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506330",
 "firstSeen": "2026-11-28T16:59+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1752,7 +1937,7 @@
 ],
 "url": "https://www.myjobs.ge/ka/vacancy/32709",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -1805,7 +1990,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774197",
 "firstSeen": "2026-11-14T15:28+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1840,7 +2025,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774263",
 "firstSeen": "2026-11-11T15:52+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1875,7 +2060,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773857",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1932,7 +2117,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773823",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2031,7 +2216,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773580",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2070,7 +2255,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773665",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -2126,7 +2311,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506118",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2185,7 +2370,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506087",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2240,7 +2425,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773437",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2278,7 +2463,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773415",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2319,7 +2504,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506595",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2378,7 +2563,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773165",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -2440,7 +2625,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000165688044",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -2677,7 +2862,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773201",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -2728,7 +2913,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772806",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2796,7 +2981,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772813",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2863,7 +3048,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772729",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2946,7 +3131,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772872",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3060,7 +3245,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772510",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -3118,7 +3303,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772552",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3278,7 +3463,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772284",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -3313,7 +3498,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772028",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -3348,7 +3533,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772027",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -3367,63 +3552,6 @@
 "textLen": 211
 },
 {
-"id": "56508055e415",
-"title": "უფროსი შიდა აუდიტორი",
-"company": "ჯიაიჯი ჰოლდინგი",
-"logo": "https://d1hedpmorgly0j.cloudfront.net/logo/16899/706c506c-425d-4d5f-979c-d680d9ae096b.png",
-"salary": null,
-"published": "2026-12-02",
-"deadline": "2026-12-18",
-"location": "თბილისი",
-"sources": [
-{
-"site": "hr.ge",
-"url": "https://www.hr.ge/announcement/505292"
-},
-{
-"site": "cv.ge",
-"url": "https://www.cv.ge/announcement/505292"
-}
-],
-"url": "https://www.hr.ge/announcement/505292",
-"firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-18T22:12+04:00",
-"active": false,
-"skills": [
-"Excel"
-],
-"languages": [
-"ინგლისური",
-"რუსული"
-],
-"exp": 3,
-"level": "Senior",
-"direction": "აუდიტი",
-"remote": null,
-"summary": {
-"about": "შპს ,,ჯიაიჯი ჰოლდინგის “ შვილობილი კომპანია სს ,,რისკების მართვისა და სადაზღვევო კომპანია გლობალ ბენეფიტს ჯორჯია'' აცხადებს ვაკანსიას უფროსი შიდა აუდიტორის თანამდებობაზე.",
-"duties": [
-"შიდა აუდიტის ერთიანი პოლიტიკისა და სისტემის შესაბამისად სამოქმედო გეგმების შემუშავება და აღსრულების უზრუნველყოფა",
-"რისკებზე დაფუძნებული აუდიტის გეგმების შემუშავება, შეთანხმება და მათი აღსრულების უზრუნველყოფა",
-"კომპანიაში რისკების გამოვლენა-ანალიზი და შიდა კონტროლის სისტემის ეფექტურობის შეფასება",
-"მარეგულირებელი ნორმატიული აქტების, შიდა დებულებების, პოლიტიკებისა და სხვა რეგულაციების მოთხოვნათა შესრულების უზრუნველყოფის სისტემის შემუშავება",
-"შიდა ორგანიზაციული პროცესების ანალიზი, ეფექტიანობის შეფასება, გაუმჯობესების მიზნით რეკომენდაციების გაცემა და შემდგომი აღსრულების მონიტორინგი",
-"ანგარიშგებებისა და პრეზენტაციების მომზადება დაინტერესებულ მხარეებთან წარსადგენად"
-],
-"reqs": [
-"ბაკალავრის ან მაგისტრის ხარისხი ბიზნეს ადმინისტრირების, ფინანსების ან აუდიტის მიმართულებით",
-"არანაკლებ 3-წლიანი მუშაობის გამოცდილება აუდიტის მიმართულებით",
-"აუცილებელია ინგლისური ენის ძალიან კარგად ცოდნა, სასურველია რუსული ენის საკომუნიკაციო დონეზე ცოდნა",
-"MS Office სტანდარტული პროგრამების ძალიან კარგად ცოდნა",
-"ERP სისტემებთან მუშაობის გამოცდილება",
-"შიდა აუდიტის მიმართულებით მუშაობის გამოცდილება",
-"შიდა აუდიტის საერთაშორისო სტანდარტების ცოდნა"
-],
-"offers": []
-},
-"textLen": 2947
-},
-{
 "id": "712862150da6",
 "title": "ფინანსური ანალიტიკოსი",
 "company": "მონოლით ჯგუფი",
@@ -3440,7 +3568,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772014",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3492,7 +3620,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771888",
 "firstSeen": "2026-12-02T02:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3684,7 +3812,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771442",
 "firstSeen": "2026-11-30T19:27+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -3743,7 +3871,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771455",
 "firstSeen": "2026-11-30T19:27+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3852,7 +3980,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504770",
 "firstSeen": "2026-11-09T16:52+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -3897,7 +4025,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771454",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3954,7 +4082,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=771268",
 "firstSeen": "2026-11-27T21:38+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3987,7 +4115,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770987",
 "firstSeen": "2026-11-27T17:51+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "სტატისტიკა"
@@ -4038,7 +4166,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504609",
 "firstSeen": "2026-11-27T17:51+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -4152,7 +4280,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504266",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -4207,7 +4335,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770874",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4245,7 +4373,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770829",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -4280,7 +4408,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770815",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4313,7 +4441,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770814",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4350,7 +4478,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503996",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "IFRS"
@@ -4412,7 +4540,7 @@
 ],
 "url": "https://www.hr.ge/announcement/504219",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -4618,7 +4746,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770591",
 "firstSeen": "2026-11-25T18:22+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4813,7 +4941,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770515",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -4846,7 +4974,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=770359",
 "firstSeen": "2026-11-24T23:04+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -4904,7 +5032,7 @@
 ],
 "url": "https://www.hr.ge/announcement/503900",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SAP",
@@ -6678,7 +6806,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000161232145",
 "firstSeen": "2026-11-12T16:42+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -7104,7 +7232,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=767215",
 "firstSeen": "2026-11-10T16:39+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -7240,7 +7368,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000160610654",
 "firstSeen": "2026-11-09T21:47+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -10038,68 +10166,6 @@
 "textLen": 1109
 },
 {
-"id": "f0cb4ec3ebfc",
-"title": "ანალიტიკოსი - რეგიონალური კორპორატიული კლიენტების მომსახურების განყოფილება",
-"company": "თიბისი",
-"logo": "https://static.tnet.ge/myjobs/company/36.jpg?v=2",
-"salary": null,
-"published": "2026-10-20",
-"deadline": "2027-01-20",
-"location": "თბილისი",
-"sources": [
-{
-"site": "TBC კარიერა",
-"url": "https://jobs.smartrecruiters.com/TBCBANK/744000156505414"
-},
-{
-"site": "myjobs.ge",
-"url": "https://www.myjobs.ge/ka/vacancy/32999"
-}
-],
-"url": "https://jobs.smartrecruiters.com/TBCBANK/744000156505414",
-"firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
-"active": true,
-"skills": [
-"Excel"
-],
-"languages": [
-"ინგლისური",
-"რუსული"
-],
-"exp": null,
-"level": "Middle",
-"direction": "რისკი / საკრედიტო",
-"remote": null,
-"summary": {
-"about": "ჩვენ ვართ თიბისი - წამყვანი ფინანსური ინსტიტუტი რეგიონში, სადაც გამბედავი და მიზანსწრაფული გუნდი, ჩვენს მისიას ვასრულებთ და ადამიანების ცხოვრებას ვამარტივებთ. ჩვენ ვადგენთ მომსახურების ახალ სტანდარტს მონაცემთა ანალიზის, ხელოვნური ინტელექტისა და ციფრული…",
-"duties": [
-"მიიღებ და დაამუშავებ კლიენტის საკრედიტო განაცხადებს",
-"გაანალიზებ კლიენტების ფინანსური მაჩვენებლებს და შესაბამისად მოამზადებ სრულყოფილ სასესხო პროექტებს",
-"მოამზადებ ფინანსურ მოდელებსა და განსაზღვრავ საპროგნოზო ფინანსურ მაჩვენებლებს",
-"შეაფასებ პროექტების რისკიანობას",
-"დააორგანიზებ გირაოს შეფასების პროცესს და აღნიშნული პროექტში სწორად ასახვას",
-"საკრედიტო კომიტეტზე წარადგენ პროექტს"
-],
-"reqs": [
-"უმაღლესი განათლება ფინანსების ან ბიზნეს ადმინისტრირების მიმართულებით (CFA ან/და ACCA ჩაითვლება უპირატესად)",
-"ფინანსურ ანალიტიკოსად მუშაობის მინუმუმ ორ წლიანი გამოცდილება",
-"ინგლისური და რუსული ენების მაღალ დონეზე ცოდნა",
-"ფინანსების ცოდნა",
-"ბანკის სტრუქტურისა და ფუნქციების გადანაწილების ცოდნა",
-"საბანკო კანონმდებლობის ცოდნა",
-"საბანკო პროდუქტებისა და პროცესების, ტარიფების ცოდნა"
-],
-"offers": [
-"ანონიმური ვებ-ფორმა #1 – https://form.jotform.me/tbcbank/anonymous-hotline",
-"ანონიმური ვებ-ფორმა #2 – https://app.safecall.co.uk/ka/file-a-report",
-"ანონიმური ცხელი ხაზი – 0800 100 268",
-"ანონიმური წერილი"
-]
-},
-"textLen": 3634
-},
-{
 "id": "67264e61d3cf",
 "title": "აუდიტისა და მონიტორინგის განყოფილების სპეციალისტი",
 "company": "აგროჰაბი",
@@ -11131,7 +11197,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/743999956340743",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2026-12-22T01:44+04:00",
+"lastSeen": "2026-12-22T15:36+04:00",
 "active": true,
 "skills": [
 "Excel"
