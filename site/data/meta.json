@@ -1,37 +1,33 @@
 {
- "updated": "2026-12-29T16:32+04:00",
- "active": 70,
+ "updated": "2026-12-29T19:56+04:00",
+ "active": 68,
  "total": 245,
- "new": 3,
- "newIds": [
-  "216327821af6",
-  "385bab70047e",
-  "b029455db9e3"
- ],
+ "new": 0,
+ "newIds": [],
  "sources": [
   {
    "site": "jobs.ge",
    "ok": true,
-   "count": 55,
-   "sec": 10.7
+   "count": 53,
+   "sec": 9.1
   },
   {
    "site": "hr.ge",
    "ok": true,
    "count": 24,
-   "sec": 23.8
+   "sec": 19.7
   },
   {
    "site": "myjobs.ge",
    "ok": true,
    "count": 3,
-   "sec": 58.0
+   "sec": 56.6
   },
   {
    "site": "cv.ge",
    "ok": true,
    "count": 21,
-   "sec": 22.8
+   "sec": 20.1
   },
   {
    "site": "hh.ge",
@@ -49,19 +45,19 @@
    "site": "openjobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 12.8
+   "sec": 13.1
   },
   {
    "site": "unijobs.ge",
    "ok": true,
    "count": 0,
-   "sec": 13.1
+   "sec": 12.6
   },
   {
    "site": "joob.ge",
    "ok": true,
    "count": 0,
-   "sec": 31.8
+   "sec": 28.3
   }
  ]
 }
