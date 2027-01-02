@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T00:55+04:00",
+"updated": "2027-01-02T15:29+04:00",
 "jobs": [
 {
 "id": "14c9ec0d99b7",
@@ -22,7 +22,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000169501129",
 "firstSeen": "2026-12-31T16:19+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -77,7 +77,7 @@
 ],
 "url": "https://www.hr.ge/announcement/508580",
 "firstSeen": "2026-12-30T19:32+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Agile/Scrum",
@@ -266,6 +266,39 @@
 "textLen": 175
 },
 {
+"id": "d4514589ba9f",
+"title": "ზრდისა და მარკეტინგის ანალიტიკის მენეჯერი",
+"company": "Hash Bank",
+"logo": "https://jobs.ge/data/clients/logo_icon/24457_hashbank_icon_6139148.gif",
+"salary": null,
+"published": "2026-12-30",
+"deadline": "2027-01-28",
+"location": "თბილისი",
+"sources": [
+{
+"site": "jobs.ge",
+"url": "https://jobs.ge/ge/?view=jobs&id=776884"
+}
+],
+"url": "https://jobs.ge/ge/?view=jobs&id=776884",
+"firstSeen": "2026-12-30T15:52+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
+"active": true,
+"skills": [],
+"languages": [],
+"exp": null,
+"level": "Middle",
+"direction": "მარკეტინგი / გაყიდვები",
+"remote": null,
+"summary": {
+"about": "\"ჰეშ ბანკი\" აცხადებს ვაკანსიას პოზიციაზე - ზრდისა და მარკეტინგის ანალიტიკის მენეჯერი . ვაკანსიის შესახებ დეტალური ინფორმაციის გასაცნობად და რეზიუმეს გადმოსაგზავნად გთხოვთ, ეწვიოთ მოცემულ ბმულს: https://hel-ai.com/apply/SozAAxbb",
+"duties": [],
+"reqs": [],
+"offers": []
+},
+"textLen": 227
+},
+{
 "id": "dec5de016249",
 "title": "შემოსავლების მართვისა და ანგარიშგების დირექტორი",
 "company": "Real Palace",
@@ -314,39 +347,6 @@
 "textLen": 2228
 },
 {
-"id": "d4514589ba9f",
-"title": "ზრდისა და მარკეტინგის ანალიტიკის მენეჯერი",
-"company": "Hash Bank",
-"logo": "https://jobs.ge/data/clients/logo_icon/24457_hashbank_icon_6139148.gif",
-"salary": null,
-"published": "2026-12-30",
-"deadline": "2027-01-28",
-"location": "თბილისი",
-"sources": [
-{
-"site": "jobs.ge",
-"url": "https://jobs.ge/ge/?view=jobs&id=776884"
-}
-],
-"url": "https://jobs.ge/ge/?view=jobs&id=776884",
-"firstSeen": "2026-12-30T15:52+04:00",
-"lastSeen": "2026-12-31T00:18+04:00",
-"active": false,
-"skills": [],
-"languages": [],
-"exp": null,
-"level": "Middle",
-"direction": "მარკეტინგი / გაყიდვები",
-"remote": null,
-"summary": {
-"about": "\"ჰეშ ბანკი\" აცხადებს ვაკანსიას პოზიციაზე - ზრდისა და მარკეტინგის ანალიტიკის მენეჯერი . ვაკანსიის შესახებ დეტალური ინფორმაციის გასაცნობად და რეზიუმეს გადმოსაგზავნად გთხოვთ, ეწვიოთ მოცემულ ბმულს: https://hel-ai.com/apply/SozAAxbb",
-"duties": [],
-"reqs": [],
-"offers": []
-},
-"textLen": 227
-},
-{
 "id": "216327821af6",
 "title": "ფინანსური ანალიტიკოსი",
 "company": "აშშ საელჩო",
@@ -363,7 +363,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776794",
 "firstSeen": "2026-12-29T16:32+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -399,7 +399,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776815",
 "firstSeen": "2026-12-29T16:32+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -454,7 +454,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776823",
 "firstSeen": "2026-12-29T16:32+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -493,7 +493,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776746",
 "firstSeen": "2026-12-28T17:06+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Cloud"
@@ -538,7 +538,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776601",
 "firstSeen": "2026-12-28T17:06+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -580,7 +580,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000169084409",
 "firstSeen": "2026-12-28T17:06+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -695,7 +695,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776568",
 "firstSeen": "2026-12-03T19:57+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -731,7 +731,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=776521",
 "firstSeen": "2026-11-26T17:54+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -846,7 +846,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507859",
 "firstSeen": "2026-12-03T13:24+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -896,7 +896,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507760",
 "firstSeen": "2026-12-23T15:28+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1019,7 +1019,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507759",
 "firstSeen": "2026-11-24T18:51+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SAP",
@@ -1078,7 +1078,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775919",
 "firstSeen": "2026-12-22T23:57+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1138,7 +1138,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775753",
 "firstSeen": "2026-12-22T15:36+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1237,7 +1237,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507493",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1294,7 +1294,7 @@
 ],
 "url": "https://www.hr.ge/announcement/507440",
 "firstSeen": "2026-12-21T21:11+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1344,7 +1344,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775632",
 "firstSeen": "2026-12-21T21:11+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1431,7 +1431,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775608",
 "firstSeen": "2026-12-21T15:48+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1530,7 +1530,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775370",
 "firstSeen": "2026-12-18T22:12+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "IFRS",
@@ -1583,7 +1583,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775227",
 "firstSeen": "2026-12-18T14:32+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1618,7 +1618,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=775251",
 "firstSeen": "2026-11-10T16:39+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -1651,7 +1651,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774976",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -1811,7 +1811,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774658",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -1864,7 +1864,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774651",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -1927,7 +1927,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774649",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2001,7 +2001,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506672",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2054,7 +2054,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506734",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "API"
@@ -2113,7 +2113,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506728",
 "firstSeen": "2026-12-16T04:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2219,7 +2219,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506565",
 "firstSeen": "2026-12-15T14:53+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -2319,7 +2319,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506735",
 "firstSeen": "2026-11-18T20:42+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "ETL",
@@ -2581,7 +2581,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774205",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -2641,7 +2641,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774264",
 "firstSeen": "2026-12-12T04:48+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -2962,7 +2962,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=774263",
 "firstSeen": "2026-11-11T15:52+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [
@@ -2997,7 +2997,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773857",
 "firstSeen": "2026-12-10T23:41+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3153,7 +3153,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773580",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3192,7 +3192,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773665",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3248,7 +3248,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506118",
 "firstSeen": "2026-12-09T21:55+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -3307,7 +3307,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506087",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3362,7 +3362,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773437",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3400,7 +3400,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773415",
 "firstSeen": "2026-12-08T19:29+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3441,7 +3441,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=773165",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [],
 "languages": [],
@@ -3491,7 +3491,7 @@
 ],
 "url": "https://www.hr.ge/announcement/506595",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel",
@@ -3546,7 +3546,7 @@
 ],
 "url": "https://www.hr.ge/announcement/505714",
 "firstSeen": "2026-12-07T19:20+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
@@ -3822,7 +3822,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772806",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -3890,7 +3890,7 @@
 ],
 "url": "https://jobs.ge/ge/?view=jobs&id=772813",
 "firstSeen": "2026-12-04T20:22+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -8107,7 +8107,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/744000160610654",
 "firstSeen": "2026-11-09T21:47+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "SQL",
@@ -11936,7 +11936,7 @@
 ],
 "url": "https://jobs.smartrecruiters.com/TBCBANK/743999956340743",
 "firstSeen": "2026-11-07T14:02+04:00",
-"lastSeen": "2027-01-02T00:55+04:00",
+"lastSeen": "2027-01-02T15:29+04:00",
 "active": true,
 "skills": [
 "Excel"
